@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-222108-C298-TileableLengthsOfHeightNineRectangles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "eec8fccf66da0e1c662fb3c57665ece22446f0c8c48085c1aba9f71553a37100",
+      "source": {
+        "revision": "8c1cb17abad4da50b9d866138e87768660703d87",
+        "path": "README.md",
+        "sha256": "fa672fd508408ace55c73b7e80a9b064cd39861a3f84b93837a4cdd78c4f9010",
+        "authors": [
+          "Omer Tal"
+        ],
+        "locator": "Section 2.2, the two attainable-length semigroups, page 3",
+        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "For height $9$, allowed square sizes $\\{2,3,5\\}$ give exactly the nonnegative combinations of $3,10$. Allowing size $7$ as well gives exactly the nonnegative combinations of $3,10,14$.",
+          "title": "Tileable lengths of height nine rectangles",
+          "value": "The paired semigroup equalities decide existence for each width and tell which widths gain a tiling from the extra size."
+        },
+        "zh": {
+          "statement": "高度为 $9$ 时，允许边长 $\\{2,3,5\\}$ 所得长度恰为 $3,10$ 的非负整数线性组合。再允许边长 $7$ 时，所得长度恰为 $3,10,14$ 的非负整数线性组合。",
+          "title": "高度为九的矩形的可铺砌长度",
+          "value": "两个半群等式判定各个宽度是否可铺砌，也确定增添方块尺寸后新增的宽度。"
+        }
+      }
+    }
+  }
 }
