@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "eec8fccf66da0e1c662fb3c57665ece22446f0c8c48085c1aba9f71553a37100",
-      "source": {
-        "revision": "8c1cb17abad4da50b9d866138e87768660703d87",
-        "path": "README.md",
-        "sha256": "fa672fd508408ace55c73b7e80a9b064cd39861a3f84b93837a4cdd78c4f9010",
-        "authors": [
-          "Omer Tal"
-        ],
-        "locator": "Section 2.2, the two attainable-length semigroups, page 3",
-        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026."
-      },
       "reading": {
         "en": {
           "statement": "For height $9$, allowed square sizes $\\{2,3,5\\}$ give exactly the nonnegative combinations of $3,10$. Allowing size $7$ as well gives exactly the nonnegative combinations of $3,10,14$.",
@@ -35,7 +23,43 @@
           "title": "高度为九的矩形的可铺砌长度",
           "value": "两个半群等式判定各个宽度是否可铺砌，也确定增添方块尺寸后新增的宽度。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Length zero includes the empty tiling. Fourteen is a generator only when seven-squares are allowed.",
+        "correspondence": {
+          "conclusion": "For height $9$, allowed square sizes $\\{2,3,5\\}$ give exactly the nonnegative combinations of $3,10$. Allowing size $7$ as well gives exactly the nonnegative combinations of $3,10,14$.",
+          "correspondence": "The paired semigroup equalities decide existence for each width and tell which widths gain a tiling from the extra size.",
+          "definitions": "A tiling is a finite set of axis-parallel squares with integer side lengths, contained in the rectangle. Each point of the half-open rectangle belongs to exactly one half-open square. The model allows real corner coordinates. Along any horizontal or vertical line avoiding tile vertices, successive tile widths or heights are integers, so the relevant tile coordinates are integers.",
+          "hypotheses": "Dimensions and allowed side lengths use the bounds written in the proposition.",
+          "reviewer": "site-review-GweA8I2ji4I0MZK49B4sf5KFT3xlbEgvobjXtfU4NZI",
+          "scope": "Section 2.2, the two attainable-length semigroups, page 3",
+          "source_statement": "$L_{9}(\\{2,3,5\\})=\\langle 3,10\\rangle\\qquad\\text{and}\\qquad L_{9}(\\{2,3,5,7\\})=\\langle 3,10,14\\rangle.$"
+        },
+        "dependencies": "Lean natural and real arithmetic, Mathlib finite sets, and the tile coverage definitions in the file.",
+        "domains": "Natural-number dimensions and side lengths, real corner coordinates, and finite tilings.",
+        "evidence": {
+          "audit_sha256": "1c52d3a021cf9b5180399cd712a650622d85305d6b0fd407b69a71140b1eb680",
+          "owner_pull_request": 1,
+          "proposal_sha256": "411bf13657b3ab8af499139e2ad665abbec309fc624efa4e79d17b6ffc7ee82f"
+        },
+        "nonvacuity": "Three squares of side length three tile a nine by three rectangle.",
+        "preparer": "site-publication-8c1cb17abad4da50b9d866138e87768660703d87",
+        "reviewer": "site-review-GweA8I2ji4I0MZK49B4sf5KFT3xlbEgvobjXtfU4NZI",
+        "source_sha256": "fa672fd508408ace55c73b7e80a9b064cd39861a3f84b93837a4cdd78c4f9010",
+        "target_digest": "eec8fccf66da0e1c662fb3c57665ece22446f0c8c48085c1aba9f71553a37100"
+      },
+      "source": {
+        "authors": [
+          "Omer Tal"
+        ],
+        "locator": "Section 2.2, the two attainable-length semigroups, page 3",
+        "path": "README.md",
+        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026.",
+        "revision": "8c1cb17abad4da50b9d866138e87768660703d87",
+        "sha256": "fa672fd508408ace55c73b7e80a9b064cd39861a3f84b93837a4cdd78c4f9010"
+      },
+      "state": "ready",
+      "target_digest": "eec8fccf66da0e1c662fb3c57665ece22446f0c8c48085c1aba9f71553a37100"
     }
   }
 }
