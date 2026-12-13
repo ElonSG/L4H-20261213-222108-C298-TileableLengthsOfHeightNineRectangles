@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "宽零在两侧都出现。十四和十七只在加入七后出现，宽二十在两组均可得。",
+      "clause": "source-claim",
+      "conclusion": "无七的生成元是三和十，允许七时加十四。结论要求从铺砌到组合以及反向。",
+      "definitions": "两组允许边长各自决定可铺宽度，对于零宽允许对应的空方块集合。",
+      "dependencies": "行列交替权说明大方块数不为一。对与三元组之和都在半群，再用拼接反推。",
+      "hypotheses": "高度固定为九。任意两个五或七方块的高度之和大于九，故横向投影不重叠。",
+      "nonvacuity": "九乘三可以堆叠三块边长三的方块。九乘十四由图2提供第二组特有的底块。",
+      "quantifiers": "量化所有自然数宽度，等价式的系数独立地取非负整数，以保留所有生成元组合。",
+      "scope_and_credit": "两项半群等式来自固定稿第2点2节。图2给出底块，第4页给出必要性。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "411bf13657b3ab8af499139e2ad665abbec309fc624efa4e79d17b6ffc7ee82f",
+  "repository": "lean4human/L4H-20261213-222108-C298-TileableLengthsOfHeightNineRectangles",
+  "reviewer_operation": "site-review-GweA8I2ji4I0MZK49B4sf5KFT3xlbEgvobjXtfU4NZI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第3至4页用行列交替权说明大方块投影不重叠，且不可能恰有一个五或七方块。重组为对和三元组即可验证两个半群。宽零至四十五的成员逐项复算一致。 已逐项核对固定版和 Lean 的量词、边界、覆盖及引用。",
+  "source_digest": "fa672fd508408ace55c73b7e80a9b064cd39861a3f84b93837a4cdd78c4f9010",
+  "target_id": "proposition"
+}
